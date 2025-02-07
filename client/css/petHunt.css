@@ -1,0 +1,115 @@
+/* 🌟 Marketplace General Styles */
+body {
+  background-color: #f8f9fa;
+}
+
+/* 🌟 Ensure Main Navbar is Fixed */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030; /* Ensure it's on top */
+}
+
+/* 🌟 Fix Sub-navbar to Stick Below the Main Navbar */
+.sub-navbar {
+  position: fixed;
+  top: 56px; /* Height of the main navbar */
+  left: 0;
+  width: 100%;
+  z-index: 1020;
+  background-color: #ffffff;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* 🌟 Ensure the Page Content Starts Below Both Navbars */
+body {
+  padding-top: 50px; /* Adjust based on navbar heights */
+}
+
+/* 🌟 Sub-navbar Links */
+.sub-navbar .nav-link {
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: 0.3s ease-in-out;
+}
+
+.sub-navbar .nav-link:hover {
+  color: #007bff !important;
+}
+
+/* 🌟 Mobile Responsive */
+@media (max-width: 768px) {
+  .sub-navbar .nav-link {
+      font-size: 1rem;
+  }
+}
+
+.pet-card {
+  width: 100%;
+  max-width: 250px;
+  min-height: 150px;
+  border-radius: 8px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.pet-card:hover {
+  transform: scale(1.05);
+}
+
+.pet-card.selected {
+  border: 3px solid #28a745;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+#hunt-result {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+.progress-bar {
+  font-weight: bold;
+}
+
+#hp-bars {
+  margin-top: 20px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.progress {
+  height: 25px;
+}
+.hp-update-animation {
+  transition: width 0.5s ease-in-out;
+}
+
+#pet-hp-bar {
+  background-color: #007bff !important;
+  font-weight: bold;
+  text-align: center;
+}
+
+#enemy-hp-bar {
+  background-color: #dc3545 !important;
+  font-weight: bold;
+  text-align: center;
+}
+
+#hunt-controls button {
+  min-width: 120px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+#hunt-controls .btn-primary {
+  background: #007bff;
+  border-color: #0056b3;
+}
+
+#hunt-controls .btn-secondary {
+  background: #6c757d;
+  border-color: #545b62;
+}

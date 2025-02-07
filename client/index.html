@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Login</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+    <section class="d-flex flex-column flex-lg-row min-vh-100">
+        <div class="stats-section d-flex flex-column justify-content-center align-items-center p-4">
+            <div class="text-center">
+                <div class="stats-pill green-pill mb-3">
+                    <p class="stats-title">Total Members</p>
+                    <p class="stats-number" id="total-users">--</p>
+                </div>
+                <div class="stats-pill blue-pill mb-3">
+                    <p class="stats-title">Total Challenges Created</p>
+                    <p class="stats-number" id="total-challenges">--</p>
+                </div>
+                <div class="stats-pill pink-pill">
+                    <p class="stats-title">Top User</p>
+                    <p class="stats-number mb-1" id="top-user">--</p>
+                    <p class="stats-title mb-1">Completed Challenges</p>
+                    <p class="stats-number" id="top-user-completed">--</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="login-section d-flex flex-column justify-content-center align-items-center p-4">
+        <div class="text-center mb-4">
+            <h1 class="fw-bold">Delbert CA2
+            </h1>
+        </div>
+        <div class="card form-card shadow">
+            <div class="card-body">
+                <ul class="nav nav-tabs" id="authTabs" role="tablist">
+                    <li class="nav-item" role="presentation"><button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab" aria-controls="login" aria-selected="true">Login</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register" type="button" role="tab" aria-controls="register" aria-selected="false">Register</button></li>
+                </ul>
+                <div class="tab-content" id="authTabsContent">
+                    <div class="tab-pane fade show active pt-3" id="login" role="tabpanel" aria-labelledby="login-tab">
+                        <div class="mb-3">
+                            <label for="login-username" class="form-label">Username</label>
+                            <input type="text" class="form-control" id="login-username" placeholder="Username" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="login-password" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="login-password" placeholder="Password" />
+                        </div>
+                        <div class="d-grid">
+                            <button class="btn btn-primary" onclick="login()">Login</button>
+                        </div>
+                        <div class="text-end mt-2">
+                            <a href="#" class="small">Forgot Password?</a>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade pt-3" id="register" role="tabpanel" aria-labelledby="register-tab">
+                        <div class="mb-3">
+                            <label for="register-username" class="form-label">Username</label>
+                            <input type="text" class="form-control" id="register-username" placeholder="Username" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="register-email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="register-email" placeholder="Email" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="register-password" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="register-password" placeholder="Password" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="register-confirm-password" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="register-confirm-password" placeholder="Confirm Password" />
+                        </div>
+                        <div class="d-grid">
+                            <button class="btn btn-primary" onclick="register()">Register</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/notifications.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>

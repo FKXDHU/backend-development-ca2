@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet Hunt</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="../css/petHunt.css" />
+  </head>
+  <body>
+  <!-- 🌟 Main Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+      <button class="btn btn-danger btn-sm me-3" onclick="logout()">Logout</button>
+      <a href="mainDashboard.html" class="navbar-brand mx-auto">🐾 My Game Dashboard</a>
+      <div class="d-flex align-items-center text-white">
+        <span class="me-2">💎 Skill Points: <strong id="skillpoints">0</strong></span>
+        <span id="username" class="fw-bold">User</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🌟 Sub-navbar (Directly Below Main Navbar) -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sub-navbar">
+    <div class="container">
+      <ul class="navbar-nav w-100 d-flex justify-content-around">
+        <li class="nav-item"><a class="nav-link fw-bold text-primary" href="petsMarketplace.html">Marketplace</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold text-success" href="petsDashboard.html">Pets</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold text-danger" href="petHunt.html">Battle</a></li>
+      </ul>
+    </div>
+  </nav>
+    
+    <!-- Battle Section: HP Bars, Hunt Controls, and Round Result (placed at the top) -->
+    <div class="container mt-5 pt-5">
+      <div id="battle-section">
+        <!-- HP Bars -->
+        <div id="hp-bars" class="mt-4">
+          <div class="mb-3">
+            <label>Your Pet HP:</label>
+            <div class="progress">
+              <div id="pet-hp-bar" class="progress-bar" role="progressbar" style="width: 100%">100</div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label>Enemy HP:</label>
+            <div class="progress">
+              <div id="enemy-hp-bar" class="progress-bar bg-danger" role="progressbar" style="width: 100%">100</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hunt Controls -->
+        <div id="hunt-controls" class="mt-4">
+          <h4 class="text-center">Choose Your Move</h4>
+          <div class="d-flex justify-content-center gap-3 my-3">
+            <button class="btn btn-primary" onclick="makeHuntMove('rock')">Rock</button>
+            <button class="btn btn-primary" onclick="makeHuntMove('paper')">Paper</button>
+            <button class="btn btn-primary" onclick="makeHuntMove('scissors')">Scissors</button>
+            <button class="btn btn-secondary" onclick="makeHuntMove('retreat')">Retreat</button>
+          </div>
+        </div>
+
+        <!-- Round Result -->
+        <div id="hunt-result" class="mt-4 text-center"></div>
+      </div>
+    </div>
+
+    <!-- Pet Selection Section: Choose which pet to use (placed below the battle section) -->
+    <div class="container mt-4">
+      <h3 class="text-center my-3">Select a Pet to Hunt With</h3>
+      <div id="user-pets-list" class="row"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/petHunt.js"></script>
+    <script src="../js/notifications.js"></script>
+  </body>
+</html>

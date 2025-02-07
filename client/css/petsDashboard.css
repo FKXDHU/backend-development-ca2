@@ -1,0 +1,79 @@
+/* 🌟 Marketplace General Styles */
+body {
+  background-color: #f8f9fa;
+}
+
+/* 🌟 Ensure Main Navbar is Fixed */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030; /* Ensure it's on top */
+}
+
+/* 🌟 Fix Sub-navbar to Stick Below the Main Navbar */
+.sub-navbar {
+  position: fixed;
+  top: 56px; /* Height of the main navbar */
+  left: 0;
+  width: 100%;
+  z-index: 1020;
+  background-color: #ffffff;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* 🌟 Ensure the Page Content Starts Below Both Navbars */
+body {
+  padding-top: 50px; /* Adjust based on navbar heights */
+}
+
+/* 🌟 Sub-navbar Links */
+.sub-navbar .nav-link {
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: 0.3s ease-in-out;
+}
+
+.sub-navbar .nav-link:hover {
+  color: #007bff !important;
+}
+
+/* 🌟 Mobile Responsive */
+@media (max-width: 768px) {
+  .sub-navbar .nav-link {
+      font-size: 1rem;
+  }
+}
+
+/* 🌟 Pets Container */
+.container {
+  max-width: 1200px;
+}
+
+/* 🌟 Pet Cards */
+.pet-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.pet-card:hover {
+  transform: scale(1.02);
+}
+
+/* 🌟 Buttons */
+.btn {
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* 🌟 Mobile Responsive */
+@media (max-width: 768px) {
+  .pet-card {
+      padding: 15px;
+  }
+}

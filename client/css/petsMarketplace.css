@@ -1,0 +1,97 @@
+/* 🌟 Marketplace General Styles */
+body {
+  background-color: #f8f9fa;
+}
+
+/* 🌟 Ensure Main Navbar is Fixed */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030; /* Ensure it's on top */
+}
+
+/* 🌟 Fix Sub-navbar to Stick Below the Main Navbar */
+.sub-navbar {
+  position: fixed;
+  top: 56px; /* Height of the main navbar */
+  left: 0;
+  width: 100%;
+  z-index: 1020;
+  background-color: #ffffff;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* 🌟 Ensure the Page Content Starts Below Both Navbars */
+body {
+  padding-top: 50px; /* Adjust based on navbar heights */
+}
+
+/* 🌟 Sub-navbar Links */
+.sub-navbar .nav-link {
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: 0.3s ease-in-out;
+}
+
+.sub-navbar .nav-link:hover {
+  color: #007bff !important;
+}
+
+/* 🌟 Mobile Responsive */
+@media (max-width: 768px) {
+  .sub-navbar .nav-link {
+      font-size: 1rem;
+  }
+}
+.section-title {
+  margin-top: 30px;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  font-size: 1.5rem;
+}
+
+/* 🔹 Gear Cards Layout */
+.marketplace-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  width: 250px;
+  min-height: 200px;
+  margin: 10px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card-body {
+  text-align: center;
+  padding: 15px;
+}
+
+/* 🔵 Buttons */
+.btn-primary, .btn-success, .btn-warning {
+  width: 100%;
+  margin-top: 5px;
+}
+
+/* 🏷️ Gear Rarity Badge */
+.gear-badge {
+  font-size: 0.8rem;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background-color: #6c757d;
+  color: white;
+}
+

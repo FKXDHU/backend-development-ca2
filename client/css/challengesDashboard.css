@@ -1,0 +1,75 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.col-md-4 {
+    display: flex;
+    justify-content: center;
+    flex-grow: 1;
+    max-width: 30%;
+}
+
+.card {
+    height: auto;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); 
+    margin: 20px;
+    transform: scale(1.02); 
+}
+
+.card-body {
+    text-align: center;
+    padding: 20px;
+}
+
+.skill-points {
+    color: green;
+    font-weight: bold;
+}
+
+.completed-date {
+    color: blue;
+    font-weight: bold;
+}
+
+.btn-warning, .btn-success, .btn-primary {
+    width: 100%;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 14px;
+    border: none;
+    color: black !important;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+.btn-warning { background-color: #ffca28 !important; }
+.btn-success { background-color: #198754 !important; }
+.btn-primary { background-color: #0d6efd !important; }
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .col-md-4 {
+        max-width: 90%;
+    }
+
+    .card {
+        width: 100%;
+        margin: 10px;
+    }
+}
